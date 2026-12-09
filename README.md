@@ -72,6 +72,28 @@ This analysis describes the recorded campaigns. It does not isolate incremental 
 
 **Harsh Kumar** · [Portfolio](https://harsh12103.github.io/) · [GitHub](https://github.com/harsh12103)
 
+
+## Project structure
+
+```text
+marketing-campaign-analysis/
+├── README.md  # Project documentation and interpretation
+├── marketing-campaign-performance.csv  # Dataset
+├── marketing-campaign-details.csv  # Dataset
+├── image.png  # Full dashboard screenshot
+├── readme-kpi-cards.png  # Dashboard detail
+├── readme-roi-gauge.png  # Dashboard detail
+├── readme-revenue-by-campaign.png  # Dashboard detail
+├── readme-roi-by-campaign.png  # Dashboard detail
+├── readme-spend-and-roi.png  # Dashboard detail
+├── readme-campaign-type.png  # Dashboard detail
+└── readme-regional-spend-revenue.png  # Dashboard detail
+```
+
+**Files:** [marketing-campaign-performance.csv](marketing-campaign-performance.csv) · [marketing-campaign-details.csv](marketing-campaign-details.csv).
+
+The performance CSV contains 1,000 campaign records; the details CSV has eight campaign-level reference rows. Match on `CampaignName` when you need the channel type. Calculate portfolio ROI from the performance table rather than averaging the summary file’s ROI values.
+
 ## Full dashboard
 
 ![Full marketing Power BI dashboard](image.png)

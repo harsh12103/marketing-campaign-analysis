@@ -16,7 +16,7 @@ This Power BI portfolio project compares revenue, spend and return across channe
 
 Return on total spend is a separate calculation from the dashboard’s average ROI card. Radio Ads led on return on total spend; Influencer Marketing led on average campaign ROI.
 
-![Marketing KPI cards for revenue, spend, average ROI and top campaign](readme-kpi-cards.png)
+![Marketing KPI cards for revenue, spend, average ROI and top campaign](Screenshots/readme-kpi-cards.png)
 
 ## Charts and interpretation
 
@@ -24,37 +24,37 @@ Return on total spend is a separate calculation from the dashboard’s average R
 
 The gauge displays 67.63%, the mean campaign ROI. It does not show the 65.56% return on total spend.
 
-![ROI performance gauge](readme-roi-gauge.png)
+![ROI performance gauge](Screenshots/readme-roi-gauge.png)
 
 ### 2. Revenue by campaign
 
 Search Engine Ads brought in the highest recorded revenue (6.3M). Revenue shows scale, not how efficiently the budget was spent.
 
-![Revenue by campaign](readme-revenue-by-campaign.png)
+![Revenue by campaign](Screenshots/readme-revenue-by-campaign.png)
 
 ### 3. ROI by campaign
 
 This visual shows Influencer Marketing at the top under the dashboard’s original ROI ranking. Its axis label says Total_ROI; do not interpret it as the separate return-on-total-spend calculation.
 
-![ROI by campaign](readme-roi-by-campaign.png)
+![ROI by campaign](Screenshots/readme-roi-by-campaign.png)
 
 ### 4. Spend and ROI by campaign
 
 Compare the spend bars with the average ROI line to spot channels where spend and average return tell different stories.
 
-![Spend and ROI by campaign](readme-spend-and-roi.png)
+![Spend and ROI by campaign](Screenshots/readme-spend-and-roi.png)
 
 ### 5. Campaigns by type
 
 Digital campaigns made up 65.5% of records and traditional campaigns 34.5%. These are shares of campaign count, not shares of spend.
 
-![Campaigns by type](readme-campaign-type.png)
+![Campaigns by type](Screenshots/readme-campaign-type.png)
 
 ### 6. Spend and revenue by region
 
 This view compares both amounts by region. Use the underlying totals to calculate regional ROI rather than ranking regions by the combined bar height.
 
-![Spend and revenue by region](readme-regional-spend-revenue.png)
+![Spend and revenue by region](Screenshots/readme-regional-spend-revenue.png)
 
 ## Dataset and approach
 
@@ -77,23 +77,31 @@ This analysis describes the recorded campaigns. It does not isolate incremental 
 
 ```text
 marketing-campaign-analysis/
-├── README.md  # Project documentation and interpretation
-├── marketing-campaign-performance.csv  # Dataset
-├── marketing-campaign-details.csv  # Dataset
-├── image.png  # Full dashboard screenshot
-├── readme-kpi-cards.png  # Dashboard detail
-├── readme-roi-gauge.png  # Dashboard detail
-├── readme-revenue-by-campaign.png  # Dashboard detail
-├── readme-roi-by-campaign.png  # Dashboard detail
-├── readme-spend-and-roi.png  # Dashboard detail
-├── readme-campaign-type.png  # Dashboard detail
-└── readme-regional-spend-revenue.png  # Dashboard detail
+├── Dataset/
+│   ├── README.md
+│   ├── marketing-campaign-performance.csv
+│   └── marketing-campaign-details.csv
+├── Screenshots/
+│   ├── README.md
+│   ├── image.png
+│   ├── readme-kpi-cards.png
+│   ├── readme-roi-gauge.png
+│   ├── readme-revenue-by-campaign.png
+│   ├── readme-roi-by-campaign.png
+│   ├── readme-spend-and-roi.png
+│   ├── readme-campaign-type.png
+│   └── readme-regional-spend-revenue.png
+└── README.md
 ```
 
-**Files:** [marketing-campaign-performance.csv](marketing-campaign-performance.csv) · [marketing-campaign-details.csv](marketing-campaign-details.csv).
+**Browse:** [Dataset](Dataset/) · [Screenshots](Screenshots/)
+
+**Files:** [marketing-campaign-performance.csv](Dataset/marketing-campaign-performance.csv) · [marketing-campaign-details.csv](Dataset/marketing-campaign-details.csv).
 
 The performance CSV contains 1,000 campaign records; the details CSV has eight campaign-level reference rows. Match on `CampaignName` when you need the channel type. Calculate portfolio ROI from the performance table rather than averaging the summary file’s ROI values.
 
+Original root-level data and image paths remain available for existing links.
+
 ## Full dashboard
 
-![Full marketing Power BI dashboard](image.png)
+![Full marketing Power BI dashboard](Screenshots/image.png)
